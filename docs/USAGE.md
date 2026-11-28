@@ -79,5 +79,5 @@ This section provides the unofficial installation guides by open-source contribu
   - [Guide](https://github.com/Alienpups/OpenVoice/blob/main/docs/USAGE_WINDOWS.md) by [@Alienpups](https://github.com/Alienpups)
   - You are welcome to contribute if you have a better installation guide. We will list you here.
 - Docker
-  - [Guide](https://github.com/StevenJSCF/OpenVoice/blob/update-docs/docs/DF_USAGE.md) by [@StevenJSCF](https://github.com/StevenJSCF)
+  - [Archived guide](https://github.com/myshell-ai/OpenVoice/blob/11cdec7d98f37c142cebcc2fcb79bf7565f6a6ad/docs/DF_USAGE.md) and [matching Dockerfile](https://github.com/myshell-ai/OpenVoice/blob/11cdec7d98f37c142cebcc2fcb79bf7565f6a6ad/docs/DockerFile) by [@StevenJSCF](https://github.com/StevenJSCF)
   - You are welcome to contribute if you have a better installation guide. We will list you here.
